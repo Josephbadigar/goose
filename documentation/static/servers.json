@@ -648,6 +648,18 @@
     "environmentVariables": []
   },
   {
+    "id": "sitepeel",
+    "name": "Sitepeel",
+    "description": "Get any public website's DESIGN.md, a clone prompt, an AI slop check, its files, fonts, colors and tech stack",
+    "url": "https://sitepeel.dev/mcp",
+    "link": "https://sitepeel.dev/mcp/",
+    "installation_notes": "Hosted remote server. Sign in with a free Sitepeel account via OAuth on first connect.",
+    "is_builtin": false,
+    "endorsed": false,
+    "environmentVariables": [],
+    "type": "streamable-http"
+  },
+  {
     "id": "square-mcp",
     "name": "Square",
     "description": "Square API for payments and business management",
